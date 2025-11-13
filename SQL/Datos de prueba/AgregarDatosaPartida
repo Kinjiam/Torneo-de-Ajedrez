@@ -1,0 +1,5 @@
+-- Insertar valores prueba en Partida
+INSERT INTO Partida (Fecha, Hora, Ronda, Estado)
+VALUES 
+(GETDATE(), '15:00', 1, 'Programada'),
+(GETDATE(), '16:00', 1, 'Programada');

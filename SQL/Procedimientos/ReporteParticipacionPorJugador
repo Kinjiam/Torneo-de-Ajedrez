@@ -1,0 +1,21 @@
+-- Automatizacion para mostrar las partidas jugadas por un jugador con su resultado
+CREATE PROCEDURE ReporteParticipacionPorJugador
+    @JugadorID INT
+AS
+BEGIN
+    SELECT 
+        j.Nombre,
+        j.Apellido,
+        p.PartidaID,
+        pa.Fecha,
+        pa.Hora,
+        p.Resultado
+    FROM 
+        Participacion p
+    INNER JOIN 
+        Jugador j ON p.JugadorID = j.JugadorID
+    INNER JOIN 
+        Partida pa ON p.PartidaID = pa.PartidaID
+    WHERE 
+        j.JugadorID = @JugadorID;
+END;

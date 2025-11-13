@@ -1,0 +1,2 @@
+-- Comprobacion vista de los detalles de la partida con jugadores y resultados
+SELECT * FROM VistaDetallePartidas;

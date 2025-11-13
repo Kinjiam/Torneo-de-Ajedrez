@@ -1,0 +1,18 @@
+-- Crear vista para mostrar el detalle completo de cada partida
+CREATE VIEW VistaDetallePartidas AS
+SELECT 
+    pa.PartidaID,
+    pa.Fecha,
+    pa.Hora,
+    pa.Ronda,
+    pa.Estado,
+    j.JugadorID,
+    j.Nombre,
+    j.Apellido,
+    pr.Resultado
+FROM 
+    Partida pa
+INNER JOIN 
+    Participacion pr ON pa.PartidaID = pr.PartidaID
+INNER JOIN 
+    Jugador j ON pr.JugadorID = j.JugadorID;

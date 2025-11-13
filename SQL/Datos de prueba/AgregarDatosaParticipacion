@@ -1,0 +1,5 @@
+-- Insertar valores prueba en Participacion
+INSERT INTO Participacion (PartidaID, JugadorID, Resultado)
+VALUES 
+(1, 1, 'Ganó'),
+(2, 2, 'Perdió');

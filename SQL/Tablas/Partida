@@ -1,0 +1,8 @@
+--Crear la tabla 'Partida' Donde se van a regitrar todas las partidas que se van a jugar
+CREATE TABLE Partida (
+    PartidaID INT PRIMARY KEY IDENTITY(1,1),
+    Fecha DATE NOT NULL,
+    Hora TIME NOT NULL,
+    Ronda INT,
+    Estado VARCHAR(20)
+);

@@ -1,0 +1,2 @@
+-- Indice para filtrar los JOINS recientes
+CREATE NONCLUSTERED INDEX IX_Participacion_Partida ON Participacion(PartidaID);

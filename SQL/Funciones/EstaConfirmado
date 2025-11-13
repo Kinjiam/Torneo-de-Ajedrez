@@ -1,0 +1,10 @@
+-- Función para verificar la confirmación de un jugador 
+CREATE FUNCTION EstaConfirmado (@JugadorID INT)
+RETURNS BIT
+AS
+BEGIN
+    DECLARE @Confirmado BIT;
+    SELECT @Confirmado = ConfirmacionParticipacion
+    FROM Inscripcion
+    WHERE JugadorID = @JugadorID;
+    RETURN @Confirmado;

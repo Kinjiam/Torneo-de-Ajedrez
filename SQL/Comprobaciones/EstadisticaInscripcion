@@ -1,0 +1,2 @@
+-- Comprobación de las estadísticas de inscripcion
+SELECT * FROM VistaEstadisticasInscripcion;

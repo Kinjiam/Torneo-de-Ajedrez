@@ -1,0 +1,2 @@
+-- Indice para filtar consultas por calendario 
+CREATE NONCLUSTERED INDEX IX_Partida_FechaHora ON Partida(Fecha, Hora);

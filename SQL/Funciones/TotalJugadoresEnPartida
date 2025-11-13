@@ -1,0 +1,11 @@
+-- Crear funcion para saber los participntes de una partida 
+CREATE FUNCTION TotalJugadoresEnPartida (@PartidaID INT)
+RETURNS INT
+AS
+BEGIN
+    DECLARE @Total INT;
+    SELECT @Total = COUNT(*)
+    FROM Participacion
+    WHERE PartidaID = @PartidaID;
+    RETURN @Total;
+END;

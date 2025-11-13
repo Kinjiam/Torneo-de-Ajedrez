@@ -1,0 +1,5 @@
+-- Insertar valores prueba en jugador 
+INSERT INTO Jugador (Nombre, Apellido, Edad, NivelHabilidad, Email)
+VALUES 
+('Ana', 'Gómez', 28, 'Intermedio', 'ana@ejemplo.com'),
+('Luis', 'Martínez', 35, 'Avanzado', 'luis@ejemplo.com');

@@ -1,0 +1,7 @@
+-- Automatización para eliminar las incripciones que no han sido confirmadas 
+CREATE PROCEDURE EliminarInscripcionesNoConfirmadas
+AS
+BEGIN
+    DELETE FROM Inscripcion
+    WHERE ConfirmacionParticipacion = 0;
+END;

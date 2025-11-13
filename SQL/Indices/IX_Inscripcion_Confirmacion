@@ -1,0 +1,2 @@
+-- Crear indice para poder filtrar por jugadores confirmados
+CREATE NONCLUSTERED INDEX IX_Inscripcion_Confirmacion ON Inscripcion(ConfirmacionParticipacion);

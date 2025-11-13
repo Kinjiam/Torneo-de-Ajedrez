@@ -1,0 +1,11 @@
+--Crear Función para el conteo de participantes confirmados 
+CREATE FUNCTION ContarParticipantesConfirmados()
+RETURNS INT
+AS
+BEGIN
+    DECLARE @TotalConfirmados INT;
+    SELECT @TotalConfirmados = COUNT(*)
+    FROM Inscripcion
+    WHERE ConfirmacionParticipacion = 1;
+    RETURN @TotalConfirmados;
+END;

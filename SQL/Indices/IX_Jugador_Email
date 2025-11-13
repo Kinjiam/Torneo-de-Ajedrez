@@ -1,0 +1,2 @@
+-- Creacion de un indice para búsqueda por correo 
+CREATE NONCLUSTERED INDEX IX_Jugador_Email ON Jugador(Email);

@@ -1,0 +1,9 @@
+-- Crear Tabla Jugador donde se registrarán los datos de cada participante
+CREATE TABLE Jugador (
+    JugadorID INT PRIMARY KEY IDENTITY(1,1),
+    Nombre VARCHAR(50) NOT NULL,
+    Apellido VARCHAR(50) NOT NULL,
+    Edad INT,
+    NivelHabilidad VARCHAR(20),
+    Email VARCHAR(100) UNIQUE
+);

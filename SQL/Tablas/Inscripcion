@@ -1,0 +1,8 @@
+-- Crear Tabla Inscripcion para llevar un registro de cada participante inscrito en el torneo 
+CREATE TABLE Inscripcion (
+    InscripcionID INT PRIMARY KEY IDENTITY(1,1),
+    JugadorID INT NOT NULL,
+    FechaInscripcion DATE NOT NULL,
+    ConfirmacionParticipacion BIT DEFAULT 0,
+    FOREIGN KEY (JugadorID) REFERENCES Jugador(JugadorID)
+);

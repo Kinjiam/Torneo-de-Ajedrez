@@ -1,0 +1,9 @@
+--Crear tabla 'Participacion' que se usa para registrar participaciones asociando a un jugador
+CREATE TABLE Participacion (
+    ParticipacionID INT PRIMARY KEY IDENTITY(1,1),
+    PartidaID INT NOT NULL,
+    JugadorID INT NOT NULL,
+    Resultado VARCHAR(20),
+    FOREIGN KEY (PartidaID) REFERENCES Partida(PartidaID),
+    FOREIGN KEY (JugadorID) REFERENCES Jugador(JugadorID)
+);

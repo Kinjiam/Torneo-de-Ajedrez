@@ -1,0 +1,10 @@
+-- Automatizacion para agregar jugadores a una partida 
+CREATE PROCEDURE AgregarJugadorAPartida
+    @PartidaID INT,
+    @JugadorID INT,
+    @Resultado VARCHAR(20)
+AS
+BEGIN
+    INSERT INTO Participacion (PartidaID, JugadorID, Resultado)
+    VALUES (@PartidaID, @JugadorID, @Resultado);
+END;

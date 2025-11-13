@@ -1,0 +1,13 @@
+-- Crear vista para las partidas en las que participa cada jugador 
+CREATE VIEW VistaPartidasPorJugador AS
+SELECT 
+    j.JugadorID,
+    j.Nombre,
+    j.Apellido,
+    COUNT(p.ParticipacionID) AS TotalPartidasJugadas
+FROM 
+    Jugador j
+LEFT JOIN 
+    Participacion p ON j.JugadorID = p.JugadorID
+GROUP BY 
+    j.JugadorID, j.Nombre, j.Apellido;

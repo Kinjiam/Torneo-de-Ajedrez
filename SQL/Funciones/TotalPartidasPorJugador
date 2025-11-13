@@ -1,0 +1,11 @@
+-- Función para realizar el conteo de en cuantas partidas ha participado un jugador
+CREATE FUNCTION TotalPartidasPorJugador (@JugadorID INT)
+RETURNS INT
+AS
+BEGIN
+    DECLARE @Total INT;
+    SELECT @Total = COUNT(*)
+    FROM Participacion
+    WHERE JugadorID = @JugadorID;
+    RETURN @Total;
+END;

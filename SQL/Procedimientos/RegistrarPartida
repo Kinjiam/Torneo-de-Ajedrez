@@ -1,0 +1,11 @@
+-- Automatizacion para el registro de una nueva partida 
+CREATE PROCEDURE RegistrarPartida
+    @Fecha DATE,
+    @Hora TIME,
+    @Ronda INT,
+    @Estado VARCHAR(20)
+AS
+BEGIN
+    INSERT INTO Partida (Fecha, Hora, Ronda, Estado)
+    VALUES (@Fecha, @Hora, @Ronda, @Estado);
+END;

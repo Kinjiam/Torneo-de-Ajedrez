@@ -1,0 +1,2 @@
+--Comprobación vista partidas por jugador
+SELECT * FROM VistaPartidasPorJugador;

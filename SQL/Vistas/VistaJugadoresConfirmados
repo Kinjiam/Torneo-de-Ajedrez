@@ -1,0 +1,14 @@
+-- Crear la vista para Los jugadores que han confirmado asistencia
+CREATE VIEW VistaJugadoresConfirmados AS
+SELECT 
+    j.JugadorID,
+    j.Nombre,
+    j.Apellido,
+    j.Email,
+    i.FechaInscripcion
+FROM 
+    Jugador j
+INNER JOIN 
+    Inscripcion i ON j.JugadorID = i.JugadorID
+WHERE 
+    i.ConfirmacionParticipacion = 1;

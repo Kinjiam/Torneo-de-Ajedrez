@@ -1,0 +1,5 @@
+-- Insertar valores prueba en inscripcion 
+INSERT INTO Inscripcion (JugadorID, FechaInscripcion, ConfirmacionParticipacion)
+VALUES 
+(1, GETDATE(), 1),
+(2, GETDATE(), 0);

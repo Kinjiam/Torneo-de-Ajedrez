@@ -1,0 +1,9 @@
+-- Crear la automatización para confirmar la participacion
+CREATE PROCEDURE ConfirmarParticipacion
+    @JugadorID INT
+AS
+BEGIN
+    UPDATE Inscripcion
+    SET ConfirmacionParticipacion = 1
+    WHERE JugadorID = @JugadorID;
+END;

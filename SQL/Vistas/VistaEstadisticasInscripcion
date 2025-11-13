@@ -1,0 +1,8 @@
+-- Crear vista para tener un resumen de inscripciones confirmadas y no confirmadas
+CREATE VIEW VistaEstadisticasInscripcion AS
+SELECT 
+    COUNT(*) AS TotalInscripciones,
+    SUM(CASE WHEN ConfirmacionParticipacion = 1 THEN 1 ELSE 0 END) AS Confirmadas,
+    SUM(CASE WHEN ConfirmacionParticipacion = 0 THEN 1 ELSE 0 END) AS NoConfirmadas
+FROM 
+    Inscripcion;

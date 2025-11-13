@@ -1,0 +1,12 @@
+-- Función para saber cuál ha sido la última partida de un jugador
+CREATE FUNCTION UltimaPartidaPorJugador (@JugadorID INT)
+RETURNS DATE
+AS
+BEGIN
+    DECLARE @UltimaFecha DATE;
+    SELECT @UltimaFecha = MAX(pa.Fecha)
+    FROM Participacion p
+    INNER JOIN Partida pa ON p.PartidaID = pa.PartidaID
+    WHERE p.JugadorID = @JugadorID;
+    RETURN @UltimaFecha;
+END;
